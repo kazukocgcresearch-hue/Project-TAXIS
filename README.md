@@ -8,6 +8,13 @@ Research & Development.
 
 [日本語版](README.ja.md)
 
+### Research Archive
+
+- [Research Charter](RESEARCH_CHARTER.md)
+- [Research Changelog](CHANGELOG.md)
+- [Research Journal 01 — Nurturing a Small Intelligence](journal/en/001_2026-12-23.md)
+- [Research Journal 02 — Before Intelligence Is Born](journal/en/002_2026-12-24.md)
+
 ---
 
 ## Project Information
