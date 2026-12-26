@@ -1,0 +1,37 @@
+# Project TAXIS — Research Notes: First Generation
+
+Notes 001 and 002 remain unverified; no reconstruction is supplied.
+
+- [PRE — Selective Relation Update Learning (SRUL)](en/pre-numbering/SRUL.md)
+- [003 — Temporal Epistemic Learning (TEL)](en/003_TEL.md)
+- [004 — Relation Composition Discrimination Learning (RCDL)](en/004_RCDL.md)
+- [005 — Structural Contradiction Learning (SCL)](en/005_SCL.md)
+- [006 — World-Grounded Relation Generation (WGRG)](en/006_WGRG.md)
+- [007 — Controlled Semantic Environment Learning (CSEL)](en/007_CSEL.md)
+- [008 — Selective Relation Propagation Learning (SRPL)](en/008_SRPL.md)
+- [009 — Cross-Domain Relation Transfer Hypothesis (CRTH)](en/009_CRTH.md)
+- [010 — Relation Reorganization Hypothesis (RRH)](en/010_RRH.md)
+- [011 — Epistemic Boundary Learning (EBL)](en/011_EBL.md)
+- [012 — Epistemic Boundary Discrimination Learning (EBDL)](en/012_EBDL.md)
+- [013 — Task-Relevant Epistemic Coverage (TREC)](en/013_TREC.md)
+- [014 — Selective Cognitive Economy Hypothesis (SCEH)](en/014_SCEH.md)
+- [015 — Evidence-Grounded Claim Discrimination Learning (ECDL)](en/015_ECDL.md)
+- [016 — Epistemic State Transition Learning (ESTL)](en/016_ESTL.md)
+- [017 — Relation-based Knowledge Expansion Hypothesis (RKEH)](en/017_RKEH.md)
+- [018 — Relational Bridging Value (RBV)](en/018_RBV.md)
+- [019 — Relational Anomaly Learning (RAL)](en/019_RAL.md)
+- [020 — Relational Integrity Discrimination (RID)](en/020_RID.md)
+- [021 — Relational Integrity Propagation (RIP)](en/021_RIP.md)
+- [022 — Semantic Experience Density (SED)](en/022_SED.md)
+- [023 — Relation Persistence Learning Hypothesis (RPLH)](en/023_RPLH.md)
+- [024 — Epistemic Experience Distribution (EED)](en/024_EED.md)
+- [025 — Epistemic Distribution–Compositionality Hypothesis (EDCH)](en/025_EDCH.md)
+- [026 — Relation Composition Yield (RCY)](en/026_RCY.md)
+- [027 — Relational Generativity (RG)](en/027_RG.md)
+- [028 — Semantic Experience as Source Data (SESD)](en/028_SESD.md)
+- [029 — Semantic Experience Reusability (SER)](en/029_SER.md)
+- [030 — Semantic Invariance under Linguistic Transformation (SILT)](en/030_SILT.md)
+
+[Glossary](../GLOSSARY.ja.md)
+
+[Supplements](supplements/README.md)

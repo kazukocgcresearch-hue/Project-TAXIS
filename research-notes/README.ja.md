@@ -1,0 +1,37 @@
+# Project TAXIS — Research Notes: First Generation
+
+001・002は原典未確認。推測による補完は行いません。
+
+- [PRE — Selective Relation Update Learning（SRUL）](ja/pre-numbering/SRUL.md)
+- [003 — Temporal Epistemic Learning（TEL）](ja/003_TEL.md)
+- [004 — Relation Composition Discrimination Learning（RCDL）](ja/004_RCDL.md)
+- [005 — Structural Contradiction Learning（SCL）](ja/005_SCL.md)
+- [006 — World-Grounded Relation Generation（WGRG）](ja/006_WGRG.md)
+- [007 — Controlled Semantic Environment Learning（CSEL）](ja/007_CSEL.md)
+- [008 — Selective Relation Propagation Learning（SRPL）](ja/008_SRPL.md)
+- [009 — Cross-Domain Relation Transfer Hypothesis（CRTH）](ja/009_CRTH.md)
+- [010 — Relation Reorganization Hypothesis（RRH）](ja/010_RRH.md)
+- [011 — Epistemic Boundary Learning（EBL）](ja/011_EBL.md)
+- [012 — Epistemic Boundary Discrimination Learning（EBDL）](ja/012_EBDL.md)
+- [013 — Task-Relevant Epistemic Coverage（TREC）](ja/013_TREC.md)
+- [014 — Selective Cognitive Economy Hypothesis（SCEH）](ja/014_SCEH.md)
+- [015 — Evidence-Grounded Claim Discrimination Learning（ECDL）](ja/015_ECDL.md)
+- [016 — Epistemic State Transition Learning（ESTL）](ja/016_ESTL.md)
+- [017 — Relation-based Knowledge Expansion Hypothesis（RKEH）](ja/017_RKEH.md)
+- [018 — Relational Bridging Value（RBV）](ja/018_RBV.md)
+- [019 — Relational Anomaly Learning（RAL）](ja/019_RAL.md)
+- [020 — Relational Integrity Discrimination（RID）](ja/020_RID.md)
+- [021 — Relational Integrity Propagation（RIP）](ja/021_RIP.md)
+- [022 — Semantic Experience Density（SED）](ja/022_SED.md)
+- [023 — Relation Persistence Learning Hypothesis（RPLH）](ja/023_RPLH.md)
+- [024 — Epistemic Experience Distribution（EED）](ja/024_EED.md)
+- [025 — Epistemic Distribution–Compositionality Hypothesis（EDCH）](ja/025_EDCH.md)
+- [026 — Relation Composition Yield（RCY）](ja/026_RCY.md)
+- [027 — Relational Generativity（RG）](ja/027_RG.md)
+- [028 — Semantic Experience as Source Data（SESD）](ja/028_SESD.md)
+- [029 — Semantic Experience Reusability（SER）](ja/029_SER.md)
+- [030 — Semantic Invariance under Linguistic Transformation（SILT）](ja/030_SILT.md)
+
+[Glossary](../GLOSSARY.ja.md)
+
+[Supplements](supplements/README.md)
